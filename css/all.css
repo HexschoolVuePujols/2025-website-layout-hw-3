@@ -336,6 +336,7 @@ body {
 .brand-story__journey-section li {
   list-style-type: disc;
   margin-left: 27px;
+  margin-bottom: 12px;
 }
 .brand-story__journey-section li:nth-last-child(1) {
   margin-bottom: 0;
